@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+build/
+backend/uploads/
+*service-account*.json
+project-471-*.json
+.DS_Store
